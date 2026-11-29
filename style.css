@@ -35,7 +35,7 @@ nav a[aria-current='page'] { color: var(--accent); }
 .eyebrow { margin: 0; color: var(--accent); font-size: 10px; letter-spacing: .15em; font-weight: 600; }
 .tiny-dot { display: inline-block; width: 6px; height: 6px; background: var(--accent); border-radius: 50%; margin-right: 9px; vertical-align: 1px; }
 .hero h1 { margin: 0; font-family: var(--serif); font-size: clamp(52px, 7.2vw, 112px); font-weight: 400; letter-spacing: -.065em; line-height: .98; }
-h1 em { font-weight: 400; color: var(--accent); }
+.hero-surname { color: var(--accent); }
 .hero-affiliation { margin: 16px 0 0; font-size: 14px; color: var(--muted); }
 .hero-local-name { margin-inline-end: .7em; color: var(--ink); white-space: nowrap; }
 .intro { margin: 38px 0 15px; font-size: clamp(20px, 2vw, 27px); line-height: 1.8; letter-spacing: .07em; }
