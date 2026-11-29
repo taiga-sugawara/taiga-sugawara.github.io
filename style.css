@@ -26,25 +26,26 @@ nav a { position: relative; padding-block: 9px; text-decoration: none; white-spa
 nav a::after { content: ''; position: absolute; bottom: 0; left: 0; width: 100%; height: 2px; background: var(--accent); transform: scaleX(0); transform-origin: left; transition: transform .2s; }
 nav a:hover::after, nav a[aria-current='page']::after { transform: scaleX(1); }
 nav a[aria-current='page'] { color: var(--accent); }
-.hero { position: relative; display: grid; grid-template-columns: minmax(0, 1.6fr) minmax(0, 1fr); align-items: center; column-gap: 48px; padding-top: 76px; }
+.hero { --portrait-size: clamp(112px, 11vw, 148px); --identity-gap: clamp(24px, 4vw, 56px); padding-top: 76px; }
+.hero-identity { display: grid; grid-template-columns: var(--portrait-size) minmax(0, 1fr); align-items: center; gap: var(--identity-gap); }
+.hero-copy { margin-inline-start: calc(var(--portrait-size) + var(--identity-gap)); }
 .profile-photo { position: relative; width: 100%; aspect-ratio: 1 / 1; overflow: hidden; border-radius: 50%; }
 .profile-photo img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 20%; }
-.hero-photo { max-width: 180px; justify-self: center; }
 .about-photo { max-width: 140px; margin-top: 28px; }
 .eyebrow { margin: 0; color: var(--accent); font-size: 10px; letter-spacing: .15em; font-weight: 600; }
 .tiny-dot { display: inline-block; width: 6px; height: 6px; background: var(--accent); border-radius: 50%; margin-right: 9px; vertical-align: 1px; }
-h1 { margin: 30px 0 18px; font-family: var(--serif); font-size: clamp(74px, 8.9vw, 130px); font-weight: 400; letter-spacing: -.065em; line-height: .97; }
+.hero h1 { margin: 0; font-family: var(--serif); font-size: clamp(52px, 7.2vw, 112px); font-weight: 400; letter-spacing: -.065em; line-height: .98; }
 h1 em { font-weight: 400; color: var(--accent); }
-.japanese-name { margin: 25px 0 0; font-size: 16px; letter-spacing: .12em; }
-.japanese-name span { font-size: 12px; letter-spacing: .02em; color: var(--muted); }
+.hero-affiliation { margin: 16px 0 0; font-size: 14px; color: var(--muted); }
+.hero-local-name { margin-inline-end: .7em; color: var(--ink); white-space: nowrap; }
 .intro { margin: 38px 0 15px; font-size: clamp(20px, 2vw, 27px); line-height: 1.8; letter-spacing: .07em; }
-.hero-description { color: var(--muted); font-size: 15px; line-height: 2; }
+.hero-description { max-width: 56ch; margin: 24px 0 0; color: var(--muted); font-size: 15px; line-height: 2; }
 .hero-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 26px; margin-top: 28px; }
 .button { display: inline-flex; align-items: center; justify-content: space-between; gap: 40px; padding: 14px 22px; background: var(--accent); border: 1px solid var(--accent); color: white; font-size: 13px; text-decoration: none; }
 .button:hover { background: var(--ink); border-color: var(--ink); color: white; }
 .button span { font-size: 18px; }
 .text-link { font-size: 13px; text-decoration: none; }
-.hero-bottom { grid-column: 1 / -1; display: flex; justify-content: space-between; padding-block: 50px 23px; margin-top: 32px; border-bottom: 1px solid var(--line); font-size: 11px; letter-spacing: .14em; color: var(--muted); }
+.hero-bottom { display: flex; justify-content: flex-end; padding-block: 50px 23px; margin-top: 32px; border-bottom: 1px solid var(--line); font-size: 11px; letter-spacing: .14em; color: var(--muted); }
 .hero-bottom a { text-decoration: none; }
 .hero-bottom a span { padding-left: 20px; color: var(--accent); }
 .explore-heading { padding-block: 80px 30px; }
@@ -117,9 +118,7 @@ footer p { margin: 3px 0 0; color: var(--muted); font-size: 12px; letter-spacing
 @media (max-width: 1050px) {
   .wrap { width: calc(100% - 64px); }
   nav { gap: 17px; font-size: 12px; }
-  .hero { padding-top: 56px; column-gap: 28px; }
-  h1 { font-size: clamp(70px, 9.5vw, 105px); }
-  .japanese-name span { display: block; margin-top: 8px; }
+  .hero { padding-top: 56px; }
   .home-page-link { grid-template-columns: 30px minmax(210px, 1fr) minmax(0, 1fr) 40px; gap: 12px; }
   .section { gap: 40px; grid-template-columns: 190px minmax(0, 1fr); }
 }
@@ -129,12 +128,11 @@ footer p { margin: 3px 0 0; color: var(--muted); font-size: 12px; letter-spacing
   nav { width: 100%; gap: 8px 20px; }
   nav a { padding-block: 6px; }
   .brand { font-size: 11px; }
-  .hero { grid-template-columns: 1fr; padding-top: 46px; }
-  .hero-photo { max-width: 140px; justify-self: start; margin-top: 36px; }
-  h1 { font-size: clamp(72px, 15vw, 108px); margin-top: 26px; }
+  .hero { --portrait-size: clamp(72px, 17vw, 108px); --identity-gap: clamp(16px, 4vw, 28px); padding-top: 46px; }
+  .hero-copy { margin-inline-start: 0; }
+  .hero h1 { font-size: clamp(35px, 8vw, 57px); }
+  .hero-affiliation { margin-top: 10px; font-size: 13px; }
   .eyebrow { font-size: 9px; }
-  .japanese-name { font-size: 15px; }
-  .japanese-name span { font-size: 12px; }
   .intro { margin-top: 30px; font-size: 23px; }
   .hero-description { font-size: 14px; }
   .hero-actions { gap: 22px; }
