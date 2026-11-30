@@ -34,7 +34,7 @@ GitHub Pages用の個人ホームページです。HTMLとCSSのみで構成し�
 - [IEEE Xplore](https://doi.org/10.1109/CCTA62090.2026.11684194)：2026 IEEE CCTA（バンクーバー、2026年8月）、517–523ページ。arXiv（2603.25139）のプレプリントの正式版。
 - [共著者の業績一覧](https://sites.google.com/view/sakuramakazunori/研究業績)：2025年の学会発表3件。
 - [自動制御連合講演会の書誌情報](https://doi.org/10.11511/jacc.68.0_1963)。
-- [SICE会議論文](https://controls.papercept.net/images/temp/SICE/files/0105.pdf)。
+- SICE会議論文：旧PDF URL `https://controls.papercept.net/images/temp/SICE/files/0105.pdf` は2026年11月30日に404を確認。代替の公開先が確認できるまで、日英の業績ページではリンク切れと表示。
 - [SCI学生発表賞](https://sci25.iscie.or.jp/award/)。
 - [研究室の2025年度ページ](https://www.cis.sys.es.osaka-u.ac.jp/過去のページ/2025年度)：優秀発表賞ほか。
 
