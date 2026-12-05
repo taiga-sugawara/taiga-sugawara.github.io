@@ -32,13 +32,14 @@ GitHub Pages用の個人ホームページです。HTMLとCSSのみで構成し�
 - [システム制御情報学会論文誌](https://doi.org/10.5687/iscie.39.215)：39巻9号、215–223ページ、2026年。
 - [Wiley](https://doi.org/10.1002/rnc.70119)：36巻1号、100–116ページ、2026年（早期公開は2025年8月）。
 - [IEEE Xplore](https://doi.org/10.1109/CCTA62090.2026.11684194)：2026 IEEE CCTA（バンクーバー、2026年8月）、517–523ページ。arXiv（2603.25139）のプレプリントの正式版。
-- [共著者の業績一覧](https://sites.google.com/view/sakuramakazunori/研究業績)：2025年の学会発表3件。
+- [共著者の業績一覧](https://sites.google.com/view/sakuramakazunori/研究業績)：2025年の学会発表3件。2026年12月5日にIFAC World Congress 2026の題目・著者も確認し、論文URLなしで追加。
+- [第69回自動制御連合講演会プログラム](https://rengo69.sice.jp/program_new/program.html)：2026年12月5日に題目・著者・講演番号（2D3-4）・開催月を確認し、論文URLなしで追加。
 - [自動制御連合講演会の書誌情報](https://doi.org/10.11511/jacc.68.0_1963)。
 - SICE会議論文：旧PDF URL `https://controls.papercept.net/images/temp/SICE/files/0105.pdf` は2026年11月30日に404を確認。代替の公開先が確認できるまで、日英の業績ページではリンク切れと表示。
 - [SCI学生発表賞](https://sci25.iscie.or.jp/award/)。
 - [研究室の2025年度ページ](https://www.cis.sys.es.osaka-u.ac.jp/過去のページ/2025年度)：優秀発表賞ほか。
 
-Google Scholarプロフィールは自動取得できなかったため、各公開元で確認できた6件を掲載しています。全件を網羅するものではありません。提供されたPDFはリポジトリにコピーしていません。
+Google Scholarプロフィールは自動取得できなかったため、各公開元で確認できた8件を掲載しています。全件を網羅するものではありません。提供されたPDFはリポジトリにコピーしていません。
 
 ## 手元で確認
 
