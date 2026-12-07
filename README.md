@@ -33,7 +33,7 @@ GitHub Pages用の個人ホームページです。HTMLとCSSのみで構成し�
 - [Wiley](https://doi.org/10.1002/rnc.70119)：36巻1号、100–116ページ、2026年（早期公開は2025年8月）。
 - [IEEE Xplore](https://doi.org/10.1109/CCTA62090.2026.11684194)：2026 IEEE CCTA（バンクーバー、2026年8月）、517–523ページ。arXiv（2603.25139）のプレプリントの正式版。
 - [共著者の業績一覧](https://sites.google.com/view/sakuramakazunori/研究業績)：2025年の学会発表3件。2026年12月5日にIFAC World Congress 2026の題目・著者も確認し、論文URLなしで追加。
-- [第69回自動制御連合講演会プログラム](https://rengo69.sice.jp/program_new/program.html)：2026年12月5日に題目・著者・講演番号（2D3-4）・開催月を確認し、論文URLなしで追加。
+- [第69回自動制御連合講演会プログラム](https://rengo69.sice.jp/program_new/program.html)：2026年12月5日に題目・著者・講演番号（2D3-4）・開催月を確認。[J-STAGEの公開論文](https://doi.org/10.11511/jacc.69.0_1694)：2026年12月7日にDOI・ページ（1694–1699）・公開日（2026年12月4日）を確認し、日英の業績ページに反映。
 - [自動制御連合講演会の書誌情報](https://doi.org/10.11511/jacc.68.0_1963)。
 - SICE会議論文：旧PDF URL `https://controls.papercept.net/images/temp/SICE/files/0105.pdf` は2026年11月30日に404を確認。代替の公開先が確認できるまで、日英の業績ページではリンク切れと表示。
 - [SCI学生発表賞](https://sci25.iscie.or.jp/award/)。
